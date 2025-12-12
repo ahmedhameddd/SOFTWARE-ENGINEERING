@@ -1,0 +1,10 @@
+32.11.2027 ist kein gueltiges Datum.
+Sum estimated hours: 57
+
+Mia Kaiser: Keycloak aufsetzen, Ressourcenplanung KW1, Datenbankmodell entwerfen, Monitoring einrichten, Abschlussbericht verfassen
+Peter Mayr: Keycloak aufsetzen, Testumgebung vorbereiten, Monitoring einrichten, Schulung fuer Benutzer planen
+David Lonin: Keycloak aufsetzen, Testumgebung vorbereiten, Backup Strategie definieren, Abschlussbericht verfassen
+Julia Bernert: Ressourcenplanung KW1, Testumgebung vorbereiten, Benutzerhandbuch schreiben, Schulung fuer Benutzer planen, Abschlussbericht verfassen
+Ahmed Hamed: Projektplan erstellen, Datenbankmodell entwerfen, Benutzerhandbuch schreiben, Monitoring einrichten, Abschlussbericht verfassen
+
+0 errors detected

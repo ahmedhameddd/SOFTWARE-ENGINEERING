@@ -1,0 +1,139 @@
+COMPILER Tasks
+
+/*---------------- SCANNER ----------------*/
+
+CHARACTERS
+  letter = 'A'..'Z' + 'a'..'z'.
+  digit  = '0'..'9'.
+
+TOKENS
+  number = digit { digit } .
+  word   = letter { letter | digit } .
+  date   = digit digit '.' digit digit '.' digit digit digit digit .
+
+COMMENTS FROM "/*" TO "*/" NESTED
+
+IGNORE '\r' + '\n' + '\t' + ' '
+
+/*---------------- PARSER ----------------*/
+
+PRODUCTIONS
+
+  // ganze Datei
+  Tasks =
+    "{"
+      Task { "," Task }
+    "}"
+    (.
+      // Am Ende Statistik ausgeben
+      Tasks.printStatistics();
+    .)
+  .
+
+  // eine Aufgabe
+  Task =
+    "("
+      TaskDescription ";"
+      Date ";"
+      EstimatedHours ";"
+      Lead ";"
+      [ Contributors ]
+      [ Subtasks ]
+    ")"
+  .
+
+  // Description: <Text> -> currentDescription setzen
+  TaskDescription =
+    "Description:" Description<out String desc>
+    (.
+      Tasks.setDescription(desc);
+    .)
+  .
+
+  // Date: dd.MM.yyyy -> Datum prüfen
+  Date =
+    "Date:" date
+    (.
+      Tasks.checkDate(t.val);
+    .)
+  .
+
+  // Hours-estimated: n -> Summe aufaddieren
+  EstimatedHours =
+    "Hours" "-" "estimated:" number
+    (.
+      Tasks.addHours(t.val);
+    .)
+  .
+
+  // Lead: Person -> Person zu aktueller Aufgabe
+  Lead =
+    "Lead:" Person<out String name>
+    (.
+      Tasks.registerPerson(name);
+    .)
+  .
+
+  // Contributors: Liste von Personen (optional)
+  Contributors =
+    "Contributors:"
+      [
+        Person<out String name>
+        (.
+          Tasks.registerPerson(name);
+        .)
+        {
+          "," Person<out String more>
+          (.
+            Tasks.registerPerson(more);
+          .)
+        }
+      ]
+    ";"
+  .
+
+  // Subtasks: Textliste, semantisch egal
+  Subtasks =
+    "Subtasks:"
+      [
+        Description<out String d>
+        {
+          "," Description<out String d2>
+        }
+      ]
+    ";"
+  .
+
+  // mehrwortige Beschreibung
+  Description<out String text> =
+    word
+    (.
+      text = t.val;
+    .)
+    {
+      word
+      (.
+        text = text + " " + t.val;
+      .)
+    }
+  .
+
+  // Person als String
+  Person<out String name> =
+    word
+    (.
+      name = t.val;
+    .)
+    word
+    (.
+      name = name + " " + t.val;
+    .)
+    {
+      word
+      (.
+        name = name + " " + t.val;
+      .)
+    }
+  .
+
+END Tasks.

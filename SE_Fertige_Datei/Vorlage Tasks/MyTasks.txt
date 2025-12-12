@@ -1,0 +1,82 @@
+{
+    (
+        Description: Keycloak aufsetzen;
+        Date: 31.12.2024;
+        Hours-estimated: 6;
+        Lead: Mia Kaiser;
+        Contributors: Peter Mayr, David Lonin;
+        Subtasks: Docker installieren, Datenbankcontainer erstellen, Keycloakcontainer erstellen;
+    ),
+    (
+        Description: Ressourcenplanung KW1;
+        Date: 19.12.2024;
+        Hours-estimated: 11;
+        Lead: Julia Bernert;
+        Contributors: Mia Kaiser;
+        Subtasks: Ressourcenbedarf einzelner Projekte ermitteln;
+    ),
+    (
+        Description: Projektplan erstellen;
+        Date: 05.01.2025;
+        Hours-estimated: 4;
+        Lead: Ahmed Hamed;
+        Contributors: ;
+        Subtasks: ;
+    ),
+    (
+        Description: Datenbankmodell entwerfen;
+        Date: 07.01.2025;
+        Hours-estimated: 8;
+        Lead: Mia Kaiser;
+        Contributors: Ahmed Hamed;
+        Subtasks: ER Diagramm zeichnen, Relationen ableiten;
+    ),
+    (
+        Description: Testumgebung vorbereiten;
+        Date: 32.11.2027;
+        Hours-estimated: 3;
+        Lead: Peter Mayr;
+        Contributors: Julia Bernert, David Lonin;
+        Subtasks: Server aufsetzen, Testdaten einspielen;
+    ),
+    (
+        Description: Benutzerhandbuch schreiben;
+        Date: 10.02.2025;
+        Hours-estimated: 5;
+        Lead: Julia Bernert;
+        Contributors: Ahmed Hamed;
+        Subtasks: Struktur definieren, Screenshots erstellen, Text formulieren;
+    ),
+    (
+        Description: Backup Strategie definieren;
+        Date: 15.02.2025;
+        Hours-estimated: 3;
+        Lead: David Lonin;
+        Contributors: ;
+        Subtasks: Risiken analysieren, Backup Plan dokumentieren;
+    ),
+    (
+        Description: Monitoring einrichten;
+        Date: 20.02.2025;
+        Hours-estimated: 6;
+        Lead: Peter Mayr;
+        Contributors: Mia Kaiser, Ahmed Hamed;
+        Subtasks: Metriken definieren, Dashboards konfigurieren, Alarme testen;
+    ),
+    (
+        Description: Schulung fuer Benutzer planen;
+        Date: 25.02.2025;
+        Hours-estimated: 4;
+        Lead: Julia Bernert;
+        Contributors: Peter Mayr;
+        Subtasks: Agenda erstellen, Schulungsunterlagen vorbereiten;
+    ),
+    (
+        Description: Abschlussbericht verfassen;
+        Date: 28.02.2025;
+        Hours-estimated: 7;
+        Lead: Ahmed Hamed;
+        Contributors: Mia Kaiser, Julia Bernert, David Lonin;
+        Subtasks: Ergebnisse zusammenfassen, Learnings dokumentieren, Bericht finalisieren;
+    )
+}
